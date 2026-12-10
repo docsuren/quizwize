@@ -1,8 +1,5 @@
 {
  "site": "https://docsuren.github.io/quizwize/",
- "api": "",
- "live": {
-  "url": "",
-  "key": ""
- }
+ "api": "https://script.google.com/macros/s/AKfycbwpwnFuK5-NltgidtaNS2soWGKU_AtOvtXs2vbxzC1Fe71wKctmmcY5pPS7LbR-wWMp/exec",
+ "live": { "url": "", "key": "" }
 }
